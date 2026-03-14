@@ -1,0 +1,11 @@
+/* Responsive */
+@media(max-width: 900px) {
+
+    .left-section {
+        padding: 20px;
+    }
+
+    .purple-gradient-text {
+        font-size: 60px;
+    }
+}

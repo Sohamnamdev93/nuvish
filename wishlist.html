@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuvish | Assence of Modern Living</title>
+    <link rel="icon" type="image/png" href="Images/logo_img.jpg">
+    <link rel="stylesheet" href="Style.css">
+    <link rel="stylesheet" href="animation.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+        integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <div id="header"></div>
+    </header>
+    <main>
+
+        <section class="wishlist">
+            <div class="wishlist_content">
+                <span>
+                    <h1 class="text-gradient">Your Wishlist <i class="fa-solid fa-heart"></i></h1>
+                </span>
+                <div class="products">
+                                <!-- Catagory for men's -->
+            <!-- <div class="heading">
+                <h2>Men's Shirts </h2>
+                <span></span>
+                <a href="men's_shirts.html"><button class="btn">Explore More For Men</button></a>
+            </div> -->
+            <div class="grid">
+                <div class="card">
+                    <img src="Images/men's_S.jpg" alt="">
+                    <h3>Classic Shirt</h3>
+                    <div class="price">
+                                <span>
+                                    <p class="price">₹ 999 </p>
+                                </span>
+                                <span>
+                                    <p class="price">₹ 499 </p>
+                                </span>
+                            </div>
+                    <div>
+                        <span><button class="add-btn">Add to Cart</button></span>
+                        <span><button class="add-btn">Place Order</button></span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="Images/men's_S.jpg" alt="">
+                    <h3>Classic Shirt</h3>
+                    <div class="price">
+                                <span>
+                                    <p class="price">₹ 999 </p>
+                                </span>
+                                <span>
+                                    <p class="price">₹ 499 </p>
+                                </span>
+                            </div>
+                    <div>
+                        <span><button class="add-btn">Add to Cart</button></span>
+                        <span><button class="add-btn">Place Order</button></span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="Images/men's_S.jpg" alt="">
+                    <h3>Classic Shirt</h3>
+                    <div class="price">
+                                <span>
+                                    <p class="price">₹ 999 </p>
+                                </span>
+                                <span>
+                                    <p class="price">₹ 499 </p>
+                                </span>
+                            </div>
+                    <div>
+                        <span><button class="add-btn">Add to Cart</button></span>
+                        <span><button class="add-btn">Place Order</button></span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="Images/men's_S.jpg" alt="">
+                    <h3>Classic Shirt</h3>
+                    <div class="price">
+                                <span>
+                                    <p class="price">₹ 999 </p>
+                                </span>
+                                <span>
+                                    <p class="price">₹ 499 </p>
+                                </span>
+                            </div>
+                    <div>
+                        <span><button class="add-btn">Add to Cart</button></span>
+                        <span><button class="add-btn">Place Order</button></span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="Images/men's_S.jpg" alt="">
+                    <h3>Classic Shirt</h3>
+                    <div class="price">
+                                <span>
+                                    <p class="price">₹ 999 </p>
+                                </span>
+                                <span>
+                                    <p class="price">₹ 499 </p>
+                                </span>
+                            </div>
+                    <div>
+                        <span><button class="add-btn">Add to Cart</button></span>
+                        <span><button class="add-btn">Place Order</button></span>
+                    </div>
+                </div>
+            </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        fetch("footer.html")
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById("footer").innerHTML = data;
+            });
+        fetch("header.html")
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById("header").innerHTML = data;
+            });
+    </script>
+
+</body>
+
+</html>

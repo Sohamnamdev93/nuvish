@@ -1,0 +1,49 @@
+.slide_up{
+    animation: slide_up 0.8s ease-out;
+    animation-timeline: view();
+}
+
+@keyframes slide_up {
+
+    20% {
+        opacity: 0;
+        filter: blur(5px);
+        scale: 0.5;
+        transform: translateY(200px);
+    }
+
+    50% {
+        transform: translateY(0);
+        filter: blur(0px);
+        scale: 1;
+        opacity: 1;
+    }
+}
+
+/*==== Autoshow animation ====*/
+
+@keyframes autoshow {
+    0% {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+/*==== Rotate animation  ====*/
+
+@keyframes rotate {
+    from {
+        transform: rotate(-105deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+

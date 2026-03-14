@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuvish | Assence of Modern Living</title>
+    <link rel="icon" type="image/png" href="Images/logo_img.jpg">
+    <link rel="stylesheet" href="Style.css">
+    <link rel="stylesheet" href="animation.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+        integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <div id="header"></div>
+    </header>
+    <main>
+
+        <section class="contact">
+            <div class="contact_content">
+                <h1 class="text-gradient">Contact Us</h1>
+                <p>Have questions, feedback, or want to support from Nuvish? We're here to help! Reach out to us through any of the following channels:</p>
+                <ul>
+                    <li><i class="fas fa-envelope"></i> Email:<a href="mailto:nuvishenterprises@gmail.com"> nuvishenterprises@gmail.com </a></li>
+                    <li><i class="fas fa-phone"></i> Phone:<a href="tel:+91 8188961517"> +91 8188961517 </a></li>
+                    <li><i class="fas fa-map-marker-alt"></i> Address:<a href="https://maps.app.goo.gl/qiLHZb6wTUaC7fs66"> New Azadpuram, Shuklaganj, Unnao, India, 209861. </a></li>
+                    <li><i class="fas fa-globe"></i> Website: <a href="https://www.nuvish.in"> www.nuvish.in </a></li>
+                </ul>
+
+
+                <div>
+                    <h2 class="text-gradient">Return and Refund Policy</h2>
+                    <p>At Nuvish, we are committed to ensuring your satisfaction with our products. If you are not completely satisfied with your purchase, we offer a return and refund as follows:</p>
+                    <ul>
+                        <li>Returns must be initiated within 7 days of receiving the product.</li>
+                        <li>Products must be in their original condition, unused, and with all original packaging and tags intact.</li>
+                        <li>To initiate a return, please contact our customer support team at <a href="mailto:nuvishenterprises@gmail.com">nuvishenterprises@gmail.com</a></li>
+                        <li>Once we receive the returned product and verify its condition, we will process your refund within 5-7 business days.</li>
+                        <li>Refunds will be issued to the original payment method (Online Only) used for the purchase.</li>
+                        <li>Shipping costs for returns are the responsibility of the customer, unless the return is due to a defect or error on our part.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        fetch("footer.html")
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById("footer").innerHTML = data;
+            });
+        fetch("header.html")
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById("header").innerHTML = data;
+            });
+    </script>
+
+</body>
+
+</html>
